@@ -1,0 +1,120 @@
+/* Base Professional Styles */
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+
+nav {
+    background-color: #0f172a;
+    padding: 1.2rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+nav h1 {
+    color: #f8fafc;
+    margin: 0;
+    font-size: 1.4rem;
+    letter-spacing: 0.5px;
+}
+
+nav .nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav .nav-links a:hover, 
+nav .nav-links a.active {
+    color: #38bdf8;
+}
+
+/* Page Specific */
+.container {
+    max-width: 900px; /* Diperlebar agar teks dan foto muat dengan rapi */
+    margin: 4rem auto;
+    padding: 3rem;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+}
+
+/* Layout Flexbox untuk teks dan foto */
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h2 {
+    color: #0f172a;
+    font-size: 2.2rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #0ea5e9;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.description {
+    margin-bottom: 2.5rem;
+    font-size: 1.05rem;
+    color: #64748b;
+}
+
+/* Styling untuk Foto Profil */
+.hero-image {
+    flex: 0 0 250px;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%; /* Membuat foto menjadi bentuk lingkaran */
+    border: 4px solid #0ea5e9; /* Bingkai biru di sekeliling foto */
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    background-color: #0ea5e9;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0284c7;
+}
+
+/* Responsif: Mengubah layout menjadi tumpuk jika dibuka di layar HP */
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column-reverse; /* Memindahkan foto ke atas teks di HP */
+        text-align: center;
+    }
+}
